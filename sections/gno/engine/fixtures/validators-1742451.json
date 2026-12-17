@@ -1,0 +1,72 @@
+{
+  "jsonrpc": "2.0",
+  "id": "",
+  "result": {
+    "block_height": "1742451",
+    "validators": [
+      {
+        "address": "g180gwv8tjclsqqj6hlgm7gmmrzl6l69xfg3r88p",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "GjEG38KhdIL48BK4YqMoG6+YleQsAaqGOXHZneY4zkE="
+        },
+        "voting_power": "60",
+        "proposer_priority": "-224"
+      },
+      {
+        "address": "g1g0yrmdhney8pcaf9rfut4604equz604pszdsyt",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "WcLVW8DMrLVb/bxEPshzCJBAOfyHrOYBWxkGTFsv7Wo="
+        },
+        "voting_power": "60",
+        "proposer_priority": "-132"
+      },
+      {
+        "address": "g15t7f9q6km3ldt885duwl8xu5dncs98528amk4f",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "ttILeghsqDTcV/ca746GTBxa/1sPVRG4i/z+hm3jINo="
+        },
+        "voting_power": "60",
+        "proposer_priority": "180"
+      },
+      {
+        "address": "g1hqhetnnz0raw5hps6yxexl7q09a6f8w3anlptt",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "lp0lXyQoOH4DOsVComZIletIckwmt0n3AU+FWu/PwcA="
+        },
+        "voting_power": "60",
+        "proposer_priority": "120"
+      },
+      {
+        "address": "g1h97x8geqqwhh0prepcwrqskcd35g6gy5s39eny",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "LnOiG+RlrblqMDmndrJBLdasqynt3ZMSHGa+7Jm28Lw="
+        },
+        "voting_power": "60",
+        "proposer_priority": "-116"
+      },
+      {
+        "address": "g1mmgvcssjw6x4fzphupfg6mtxqt36v000c5rf2a",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "C/ttNQ/pBO7jysLremYWNab6sJ0NpvaHMXuJxAR/ku8="
+        },
+        "voting_power": "60",
+        "proposer_priority": "119"
+      },
+      {
+        "address": "g1l983yy3kpmapyzcfy53y5charfxupa5czjalea",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "TPzWMVagYuF4e4ls/sA2AX7Ypcp7xpNNIBkn3REiB6I="
+        },
+        "voting_power": "60",
+        "proposer_priority": "59"
+      }
+    ]
+  }
+}

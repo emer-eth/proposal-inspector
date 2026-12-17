@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#edf1f6"><meta name="description" content="See what a governance proposal would actually change, review the evidence, and check who is affected."><meta property="og:image" content="/mark.svg"><link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="preload" href="/fonts/literata.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/suite.css"><title>Proposal Inspector | Know what changes before you vote</title><script src="/motion.js" defer></script></head>
+<body class="case-home">
+<nav class="suite-nav" aria-label="Proposal Inspector sections"><a class="brand" href="/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 3H3v18h5m8-18h5v18h-5M8 12h8m-4-4v8" fill="none" stroke="currentColor" stroke-width="1.65"/></svg><span>Proposal Inspector</span></a><div class="suite-tabs"><a href="/" aria-current="page">Inspect proposal</a><a href="/gno/">Gno.land impact</a><a href="/payout/">Payout review</a></div></nav>
+<main id="main">
+<header class="launch-hero" aria-labelledby="launch-title">
+<div class="launch-copy">
+<p class="launch-kicker">Governance, before the vote</p>
+<h1 id="launch-title">Know what changes <em>before you vote.</em></h1>
+<p class="launch-deck">A proposal can fix access for one person and miss another. Check the outcome against public records, not just the proposal title.</p>
+<div class="launch-actions"><a class="launch-primary" href="#inspect">Inspect a proposal <span aria-hidden="true">↘</span></a><button type="button" id="wallet-connect" class="launch-wallet">Connect Adena</button></div>
+<p class="wallet-note" id="wallet-status" role="status">Connect a Gno wallet for Onyx testnet. Connecting does not sign anything.</p>
+<a class="wallet-note" id="wallet-setup" href="https://docs.gno.land/users/third-party-wallets/" hidden>Set up Adena and Onyx</a>
+</div>
+<figure class="launch-proof">
+<figcaption><span>Evidence in practice</span><span>Gno.land / #21</span></figcaption>
+<p>Same proposal.<br>Different outcome.</p>
+<dl><div><dt>Existing member on the proposed list</dt><dd class="launch-covered">Would gain access</dd></div><div><dt>New candidate left off the list</dt><dd class="launch-missed">Would still be blocked</dd></div></dl>
+<a href="/gno/?plan=21#admission-readiness">Try the admission check <span aria-hidden="true">↗</span></a>
+</figure>
+</header>
+<div class="launch-tools" id="inspect"><p class="launch-kicker">Start with a link</p><h2>Inspect a proposal</h2><p>Open a proposal across supported networks, then follow its evidence into Gno.land impact or payout review.</p></div>
+<div class="case-grid">
+<section class="intake-sheet" aria-label="Open a proposal">
+<form id="form"><label for="url">Proposal or creation transaction link</label><div class="input-line"><input id="url" type="url" inputmode="url" required placeholder="https://…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="status"><button id="inspect-button" type="submit">Inspect link <span aria-hidden="true">↗</span></button></div></form>
+<p id="status" aria-live="polite" data-state="idle">Known links open automatically as you paste them.</p>
+<details class="examples-field" id="example-browser">
+<summary><span><strong>Browse tested proposals</strong><small>Choose a chain to find an example</small></span><span class="browser-count" id="example-count" aria-hidden="true"></span></summary>
+<div class="example-layout"><div class="chain-rail"><h3 id="chains-label">Networks</h3><div id="chain-list" role="group" aria-labelledby="chains-label"></div></div>
+<div class="example-content"><h3 id="example-heading">Tested proposals</h3><p id="example-summary" role="status"></p><ul id="example-list" aria-labelledby="example-heading"></ul></div></div>
+</details>
+</section>
+<section id="result" class="case-result" hidden aria-live="polite" aria-label="Proposal evidence"></section>
+<aside class="reading-key" aria-labelledby="key-title"><h2 id="key-title">How to read a result</h2><dl><dt>On-chain record</dt><dd>Recorded proposal data or actions, not a simulation.</dd><dt>Off-chain vote</dt><dd>A vote and its reference network, not proof of execution.</dd><dt>Not verified</dt><dd>The source didn’t provide enough evidence for that conclusion.</dd></dl></aside>
+</div>
+
+<footer class="case-footer"><span>Proposal Inspector</span><span>Governance evidence and payout review</span></footer>
+</main><script type="module" src="/app.mjs"></script></body></html>

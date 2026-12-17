@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "chain": "arbitrum-one",
+  "treasury": "0x7b79108e99b8ace932a8737c471235f5fb7647df",
+  "approvals": [
+    {
+      "id": "L2BEAT October",
+      "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "recipient": "0x41626ba92c0c2a1ad38fc83920300434082b1870",
+      "amount": "4626.67"
+    },
+    {
+      "id": "Lampros September",
+      "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "recipient": "0xca4d6e4c1c7abb387668a9eb7d092a723bd08d42",
+      "amount": "3921.43"
+    },
+    {
+      "id": "Lampros October",
+      "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "recipient": "0xca4d6e4c1c7abb387668a9eb7d092a723bd08d42",
+      "amount": "4116.67"
+    }
+  ]
+}

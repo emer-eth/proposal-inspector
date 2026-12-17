@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{sections/**,fonts/**,serve.py,inspectors.py,presign_sources.py,app.mjs,index.html,examples.json,style.css,suite.css,not-found.html,motion.js,mark.svg}",
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/index?__pi_route=/"
+    },
+    {
+      "source": "/:piPath*",
+      "destination": "/api/index?__pi_route=/:piPath*"
+    }
+  ],
+  "trailingSlash": false
+}

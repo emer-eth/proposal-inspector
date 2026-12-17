@@ -1,0 +1,315 @@
+{
+  "jsonrpc": "2.0",
+  "id": "",
+  "result": {
+    "height": "1742450",
+    "results": {
+      "deliver_tx": [
+        {
+          "ResponseBase": {
+            "Error": null,
+            "Data": "KHRydWUgYm9vbCkKCg==",
+            "Events": [
+              {
+                "@type": "/tm.Event",
+                "type": "ValidatorAdded",
+                "attrs": [
+                  {
+                    "key": "op",
+                    "value": "g1342p4lqh94s8qrk48vz2x6nlh3p2hqx4zaq7sp"
+                  },
+                  {
+                    "key": "signingAddr",
+                    "value": "g1kjl5lu2uljft4nh8w6vqjggcnl63fkvuguqy0k"
+                  },
+                  {
+                    "key": "power",
+                    "value": "20"
+                  }
+                ],
+                "pkg_path": "gno.land/r/sys/validators/v0"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "ValidatorAdded",
+                "attrs": [
+                  {
+                    "key": "op",
+                    "value": "g13tx3jp4spy90dtpyxr7gjp2mfgvjnfxr7kt3ue"
+                  },
+                  {
+                    "key": "signingAddr",
+                    "value": "g1d8zrfvtfh60r4gpsp0qqksught5p3nuhssdx6e"
+                  },
+                  {
+                    "key": "power",
+                    "value": "20"
+                  }
+                ],
+                "pkg_path": "gno.land/r/sys/validators/v0"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "ValidatorAdded",
+                "attrs": [
+                  {
+                    "key": "op",
+                    "value": "g1mndkvypn3339m6yvkyutal5hk6m2yeqp5d52ly"
+                  },
+                  {
+                    "key": "signingAddr",
+                    "value": "g1rcl38epnygyxvq2ey068uxdcnptqmzk2wnmvx8"
+                  },
+                  {
+                    "key": "power",
+                    "value": "20"
+                  }
+                ],
+                "pkg_path": "gno.land/r/sys/validators/v0"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "ValidatorAdded",
+                "attrs": [
+                  {
+                    "key": "op",
+                    "value": "g1plf3fmy0h4395jcxxh63g7mzeypr06f9yrdk4d"
+                  },
+                  {
+                    "key": "signingAddr",
+                    "value": "g1re5g2h0mzwg8keladjvqu75l7ee8c0a6qc985v"
+                  },
+                  {
+                    "key": "power",
+                    "value": "20"
+                  }
+                ],
+                "pkg_path": "gno.land/r/sys/validators/v0"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "ValidatorAdded",
+                "attrs": [
+                  {
+                    "key": "op",
+                    "value": "g1982jsr4msdppq0azc3qhf80ngkrsjyqmhc2mej"
+                  },
+                  {
+                    "key": "signingAddr",
+                    "value": "g10c73l4huuv6mg50kj6vgcrjre03qq357qyd7ct"
+                  },
+                  {
+                    "key": "power",
+                    "value": "20"
+                  }
+                ],
+                "pkg_path": "gno.land/r/sys/validators/v0"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "ValidatorAdded",
+                "attrs": [
+                  {
+                    "key": "op",
+                    "value": "g1sa6j3vy8e04c95nqxsw0gpy9ktkye63yafk79e"
+                  },
+                  {
+                    "key": "signingAddr",
+                    "value": "g1d8yk4e5y30499z72h87cdm3qexqqkvezmlwtdh"
+                  },
+                  {
+                    "key": "power",
+                    "value": "20"
+                  }
+                ],
+                "pkg_path": "gno.land/r/sys/validators/v0"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "ValidatorAdded",
+                "attrs": [
+                  {
+                    "key": "op",
+                    "value": "g1cm5z4slw83sa3x0gttkvv64nx5dc39n2yxk296"
+                  },
+                  {
+                    "key": "signingAddr",
+                    "value": "g16fy3y5afqfs6v4tana4sjzv3v6ahkvft2dast3"
+                  },
+                  {
+                    "key": "power",
+                    "value": "20"
+                  }
+                ],
+                "pkg_path": "gno.land/r/sys/validators/v0"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "ValidatorAdded",
+                "attrs": [
+                  {
+                    "key": "op",
+                    "value": "g1vcwp9c4yqjxuxqtfaq3ehx8czrqam2k9c83w9d"
+                  },
+                  {
+                    "key": "signingAddr",
+                    "value": "g1m8g9l55w0hz6c8r7wwlda78u25h5rh6yupju46"
+                  },
+                  {
+                    "key": "power",
+                    "value": "20"
+                  }
+                ],
+                "pkg_path": "gno.land/r/sys/validators/v0"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "ValidatorAdded",
+                "attrs": [
+                  {
+                    "key": "op",
+                    "value": "g1l3fmz59rw8l6h29hslxt6gtna3th8s7m5vl88d"
+                  },
+                  {
+                    "key": "signingAddr",
+                    "value": "g1wtpwy6xqzv6nm3n4dvql5g4kg5wsxe5x0mf68n"
+                  },
+                  {
+                    "key": "power",
+                    "value": "20"
+                  }
+                ],
+                "pkg_path": "gno.land/r/sys/validators/v0"
+              },
+              {
+                "@type": "/tm.Event",
+                "type": "ValidatorAdded",
+                "attrs": [
+                  {
+                    "key": "op",
+                    "value": "g138mdf0gqzue3ra2r335upclngn8t8r0n72cn3h"
+                  },
+                  {
+                    "key": "signingAddr",
+                    "value": "g15vs6ghwtz80wa044te8lyqr4scjsxvpfyll8p2"
+                  },
+                  {
+                    "key": "power",
+                    "value": "20"
+                  }
+                ],
+                "pkg_path": "gno.land/r/sys/validators/v0"
+              }
+            ],
+            "Log": "msg:0,success:true,log:,events:[]",
+            "Info": ""
+          },
+          "GasWanted": "50000000",
+          "GasUsed": "28379006"
+        }
+      ],
+      "end_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        },
+        "ValidatorUpdates": [
+          {
+            "Address": "g16fy3y5afqfs6v4tana4sjzv3v6ahkvft2dast3",
+            "PubKey": {
+              "@type": "/tm.PubKeyEd25519",
+              "value": "DPKcl1yuNDnMbakmPRIJgH7yhsvqQMxSygH35OjQVSg="
+            },
+            "Power": "20"
+          },
+          {
+            "Address": "g1re5g2h0mzwg8keladjvqu75l7ee8c0a6qc985v",
+            "PubKey": {
+              "@type": "/tm.PubKeyEd25519",
+              "value": "MgxGsVLwIJiYsuunjJ78SY75QO2CtrhVR7UCWkLbWpA="
+            },
+            "Power": "20"
+          },
+          {
+            "Address": "g1d8yk4e5y30499z72h87cdm3qexqqkvezmlwtdh",
+            "PubKey": {
+              "@type": "/tm.PubKeyEd25519",
+              "value": "QyVhJm23PNKFeiHMquOmuQs//VmJwvy88L+YEywPt6w="
+            },
+            "Power": "20"
+          },
+          {
+            "Address": "g1m8g9l55w0hz6c8r7wwlda78u25h5rh6yupju46",
+            "PubKey": {
+              "@type": "/tm.PubKeyEd25519",
+              "value": "ZI8QJDDA4fHDk+zfmASndIxT9RzTuJ4/1Ihsy9EdshI="
+            },
+            "Power": "20"
+          },
+          {
+            "Address": "g10c73l4huuv6mg50kj6vgcrjre03qq357qyd7ct",
+            "PubKey": {
+              "@type": "/tm.PubKeyEd25519",
+              "value": "twG4Cood3S9VrhsYoIwLSNI4Ni4UZbt0F8ZpRUPWoEs="
+            },
+            "Power": "20"
+          },
+          {
+            "Address": "g1wtpwy6xqzv6nm3n4dvql5g4kg5wsxe5x0mf68n",
+            "PubKey": {
+              "@type": "/tm.PubKeyEd25519",
+              "value": "ydSzXU2bY0a0wJv9KD/NVn+iJMHnZHyzbmSxItS7joQ="
+            },
+            "Power": "20"
+          },
+          {
+            "Address": "g1rcl38epnygyxvq2ey068uxdcnptqmzk2wnmvx8",
+            "PubKey": {
+              "@type": "/tm.PubKeyEd25519",
+              "value": "0S6WqKjSGZPfnUAaSuXAJploBgj1hBgpFvuLJHEXV0Y="
+            },
+            "Power": "20"
+          },
+          {
+            "Address": "g15vs6ghwtz80wa044te8lyqr4scjsxvpfyll8p2",
+            "PubKey": {
+              "@type": "/tm.PubKeyEd25519",
+              "value": "4vzyxKbli8cJjagMei6Zbg0xYhIxLlrHXWG7bQm50pU="
+            },
+            "Power": "20"
+          },
+          {
+            "Address": "g1kjl5lu2uljft4nh8w6vqjggcnl63fkvuguqy0k",
+            "PubKey": {
+              "@type": "/tm.PubKeyEd25519",
+              "value": "6FweGOitDdexkzgGI3XM93fvjx3cPTFHxSBqrGnPcgo="
+            },
+            "Power": "20"
+          },
+          {
+            "Address": "g1d8zrfvtfh60r4gpsp0qqksught5p3nuhssdx6e",
+            "PubKey": {
+              "@type": "/tm.PubKeyEd25519",
+              "value": "/kRSsYGsheBHHy0RSbNGTTN9R8pJ7hjNIeREUs0HmnA="
+            },
+            "Power": "20"
+          }
+        ],
+        "ConsensusParams": null,
+        "Events": null
+      },
+      "begin_block": {
+        "ResponseBase": {
+          "Error": null,
+          "Data": null,
+          "Events": null,
+          "Log": "",
+          "Info": ""
+        }
+      }
+    }
+  }
+}

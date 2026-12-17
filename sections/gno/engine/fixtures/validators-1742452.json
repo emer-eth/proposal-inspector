@@ -1,0 +1,162 @@
+{
+  "jsonrpc": "2.0",
+  "id": "",
+  "result": {
+    "block_height": "1742452",
+    "validators": [
+      {
+        "address": "g1rcl38epnygyxvq2ey068uxdcnptqmzk2wnmvx8",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "0S6WqKjSGZPfnUAaSuXAJploBgj1hBgpFvuLJHEXV0Y="
+        },
+        "voting_power": "20",
+        "proposer_priority": "-267"
+      },
+      {
+        "address": "g1re5g2h0mzwg8keladjvqu75l7ee8c0a6qc985v",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "MgxGsVLwIJiYsuunjJ78SY75QO2CtrhVR7UCWkLbWpA="
+        },
+        "voting_power": "20",
+        "proposer_priority": "-267"
+      },
+      {
+        "address": "g180gwv8tjclsqqj6hlgm7gmmrzl6l69xfg3r88p",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "GjEG38KhdIL48BK4YqMoG6+YleQsAaqGOXHZneY4zkE="
+        },
+        "voting_power": "60",
+        "proposer_priority": "246"
+      },
+      {
+        "address": "g1g0yrmdhney8pcaf9rfut4604equz604pszdsyt",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "WcLVW8DMrLVb/bxEPshzCJBAOfyHrOYBWxkGTFsv7Wo="
+        },
+        "voting_power": "60",
+        "proposer_priority": "338"
+      },
+      {
+        "address": "g1d8zrfvtfh60r4gpsp0qqksught5p3nuhssdx6e",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "/kRSsYGsheBHHy0RSbNGTTN9R8pJ7hjNIeREUs0HmnA="
+        },
+        "voting_power": "20",
+        "proposer_priority": "-267"
+      },
+      {
+        "address": "g1d8yk4e5y30499z72h87cdm3qexqqkvezmlwtdh",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "QyVhJm23PNKFeiHMquOmuQs//VmJwvy88L+YEywPt6w="
+        },
+        "voting_power": "20",
+        "proposer_priority": "-267"
+      },
+      {
+        "address": "g1wtpwy6xqzv6nm3n4dvql5g4kg5wsxe5x0mf68n",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "ydSzXU2bY0a0wJv9KD/NVn+iJMHnZHyzbmSxItS7joQ="
+        },
+        "voting_power": "20",
+        "proposer_priority": "-267"
+      },
+      {
+        "address": "g10c73l4huuv6mg50kj6vgcrjre03qq357qyd7ct",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "twG4Cood3S9VrhsYoIwLSNI4Ni4UZbt0F8ZpRUPWoEs="
+        },
+        "voting_power": "20",
+        "proposer_priority": "-267"
+      },
+      {
+        "address": "g15t7f9q6km3ldt885duwl8xu5dncs98528amk4f",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "ttILeghsqDTcV/ca746GTBxa/1sPVRG4i/z+hm3jINo="
+        },
+        "voting_power": "60",
+        "proposer_priority": "30"
+      },
+      {
+        "address": "g15vs6ghwtz80wa044te8lyqr4scjsxvpfyll8p2",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "4vzyxKbli8cJjagMei6Zbg0xYhIxLlrHXWG7bQm50pU="
+        },
+        "voting_power": "20",
+        "proposer_priority": "-267"
+      },
+      {
+        "address": "g1kjl5lu2uljft4nh8w6vqjggcnl63fkvuguqy0k",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "6FweGOitDdexkzgGI3XM93fvjx3cPTFHxSBqrGnPcgo="
+        },
+        "voting_power": "20",
+        "proposer_priority": "-267"
+      },
+      {
+        "address": "g1hqhetnnz0raw5hps6yxexl7q09a6f8w3anlptt",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "lp0lXyQoOH4DOsVComZIletIckwmt0n3AU+FWu/PwcA="
+        },
+        "voting_power": "60",
+        "proposer_priority": "590"
+      },
+      {
+        "address": "g1h97x8geqqwhh0prepcwrqskcd35g6gy5s39eny",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "LnOiG+RlrblqMDmndrJBLdasqynt3ZMSHGa+7Jm28Lw="
+        },
+        "voting_power": "60",
+        "proposer_priority": "354"
+      },
+      {
+        "address": "g16fy3y5afqfs6v4tana4sjzv3v6ahkvft2dast3",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "DPKcl1yuNDnMbakmPRIJgH7yhsvqQMxSygH35OjQVSg="
+        },
+        "voting_power": "20",
+        "proposer_priority": "-267"
+      },
+      {
+        "address": "g1m8g9l55w0hz6c8r7wwlda78u25h5rh6yupju46",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "ZI8QJDDA4fHDk+zfmASndIxT9RzTuJ4/1Ihsy9EdshI="
+        },
+        "voting_power": "20",
+        "proposer_priority": "-267"
+      },
+      {
+        "address": "g1mmgvcssjw6x4fzphupfg6mtxqt36v000c5rf2a",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "C/ttNQ/pBO7jysLremYWNab6sJ0NpvaHMXuJxAR/ku8="
+        },
+        "voting_power": "60",
+        "proposer_priority": "589"
+      },
+      {
+        "address": "g1l983yy3kpmapyzcfy53y5charfxupa5czjalea",
+        "pub_key": {
+          "@type": "/tm.PubKeyEd25519",
+          "value": "TPzWMVagYuF4e4ls/sA2AX7Ypcp7xpNNIBkn3REiB6I="
+        },
+        "voting_power": "60",
+        "proposer_priority": "529"
+      }
+    ]
+  }
+}

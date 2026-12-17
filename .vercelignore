@@ -1,0 +1,10 @@
+.env*
+.git
+.vercel
+.DS_Store
+**/__pycache__/**
+**/*.pyc
+**/review-evidence/**
+**/*.log
+**/*.command
+**/test_*

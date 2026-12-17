@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "chain": "arbitrum-one",
+  "historyThrough": true,
+  "entries": [
+    {
+      "id": "L2BEAT October",
+      "tx": "0xd9f288e7117201d91820339c5ff9fd6cff6a226bd20ab3eeae18e5c50f2f373b",
+      "log": 17,
+      "stage": 1,
+      "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "amount": "4626.67",
+      "from": "0x7b79108e99b8ace932a8737c471235f5fb7647df",
+      "to": "0x41626ba92c0c2a1ad38fc83920300434082b1870"
+    },
+    {
+      "id": "Lampros October",
+      "tx": "0xd9f288e7117201d91820339c5ff9fd6cff6a226bd20ab3eeae18e5c50f2f373b",
+      "log": 55,
+      "stage": 1,
+      "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "amount": "4116.67",
+      "from": "0x7b79108e99b8ace932a8737c471235f5fb7647df",
+      "to": "0xca4d6e4c1c7abb387668a9eb7d092a723bd08d42"
+    },
+    {
+      "id": "Lampros September",
+      "tx": "0x0d18d490c40d02b84c34702703782527079e38c856006534daba51bf0be3a9ec",
+      "log": 5,
+      "stage": 2,
+      "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "amount": "3921.43",
+      "from": "0x7b79108e99b8ace932a8737c471235f5fb7647df",
+      "to": "0xca4d6e4c1c7abb387668a9eb7d092a723bd08d42"
+    },
+    {
+      "id": "Lampros October",
+      "tx": "0x0d18d490c40d02b84c34702703782527079e38c856006534daba51bf0be3a9ec",
+      "log": 7,
+      "stage": 2,
+      "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "amount": "4116.67",
+      "from": "0x7b79108e99b8ace932a8737c471235f5fb7647df",
+      "to": "0xca4d6e4c1c7abb387668a9eb7d092a723bd08d42"
+    },
+    {
+      "id": "Lampros October",
+      "tx": "0x04793378b8ccd9963de04c0f45fd524ba050721d1cac6d869ad22b744ac5871c",
+      "log": 0,
+      "stage": 3,
+      "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "amount": "4116.61",
+      "from": "0xca4d6e4c1c7abb387668a9eb7d092a723bd08d42",
+      "to": "0x7b79108e99b8ace932a8737c471235f5fb7647df"
+    },
+    {
+      "id": "Lampros October",
+      "tx": "0x5f10361e281dd4866a22c3cc1d687fba5c541fe28d46e7dd9c8ac2a42a105975",
+      "log": 5,
+      "stage": 4,
+      "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "amount": "0.06",
+      "from": "0xca4d6e4c1c7abb387668a9eb7d092a723bd08d42",
+      "to": "0x7b79108e99b8ace932a8737c471235f5fb7647df"
+    }
+  ]
+}

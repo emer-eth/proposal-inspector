@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Gno.land impact | Proposal Inspector</title><meta name="theme-color" content="#edf1f6"><link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="preload" href="/fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gno/style.css"><link rel="stylesheet" href="/suite.css"><script src="/motion.js" defer></script><script type="module" src="/gno/readiness.mjs"></script>
+<script src="/gno/inspector.js" defer></script>
+</head>
+<body class="case-gno"><nav class="suite-nav" aria-label="Proposal Inspector sections"><a class="brand" href="/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 3H3v18h5m8-18h5v18h-5M8 12h8m-4-4v8" fill="none" stroke="currentColor" stroke-width="1.65"/></svg><span>Proposal Inspector</span></a><div class="suite-tabs"><a href="/">Inspect proposal</a><a href="/gno/" aria-current="page">Gno.land impact</a><a href="/payout/">Payout review</a></div></nav>
+<main id="main">
+  <header class="intro-block">
+    <h1 id="headline">Who gains <span class="filing-mark">voting power?</span></h1>
+    <p>Check how a Gno.land proposal would change voting power or access before it takes effect.</p>
+    <nav class="top-links" aria-label="Gno.land impact tools">
+      <a href="#admission-readiness">Check an admission plan</a><a href="#submission-access">Submission access</a>
+      <a href="#admission-preflight">Admission preflight</a>
+      <a href="https://gno.land/r/gov/dao" target="_blank" rel="noopener noreferrer">GovDAO proposals</a>
+    </nav>
+  </header>
+  <section class="intake" aria-label="Voting power rule">
+    <form id="inspect-form" novalidate>
+      <div class="form-below">
+        <label for="proposal-url">GovDAO proposal link</label>
+        <button id="example" class="text-button" type="button">Try proposal #10</button>
+      </div>
+      <input type="url" id="proposal-url" name="proposal" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="300" required placeholder="https://gno.land/r/gov/dao:10">
+      <div class="rule-row">
+        <div>
+          <label for="group">Whose share?</label>
+          <select id="group" aria-describedby="group-help">
+            <option value="govdao-20">Validators added by #20</option>
+            <option value="affected">Validators in this proposal</option>
+            <option value="custom">Choose my own group</option>
+          </select>
+          <p id="group-help" class="hint">The ten signing addresses added by proposal #20.</p>
+        </div>
+        <div>
+          <label for="threshold">Your threshold</label>
+          <input type="text" id="threshold" value="1/3" maxlength="32" autocomplete="off" spellcheck="false" aria-describedby="threshold-help" required>
+          <p id="threshold-help" class="hint">Use a fraction or percentage, like 1/3 or 40%.</p>
+        </div>
+      </div>
+      <fieldset id="custom-group" hidden>
+        <legend>Choose active signing addresses</legend>
+        <div class="form-below">
+          <span id="validator-status" role="status">Choose from the mainnet list or paste addresses below.</span>
+          <button id="reload" type="button" class="text-button">Refresh list</button>
+        </div>
+        <div id="validator-list" hidden></div>
+        <label for="signers">Your list <span id="signer-count" aria-live="polite"></span></label>
+        <textarea id="signers" rows="3" wrap="soft" spellcheck="false" autocapitalize="off" autocomplete="off" maxlength="1250" aria-describedby="signers-help" placeholder="Paste one validator signing address per line"></textarea>
+        <p class="hint" id="signers-help">Use 1–20 unique signing addresses, not operator addresses. We recheck membership against the proposal snapshot.</p>
+      </fieldset>
+      <div class="form-finish">
+        <button id="submit" class="primary" type="submit">Check my rule <span aria-hidden="true">→</span></button>
+        <span class="hint">Your rule, not a protocol limit. Reaching the threshold counts.</span>
+      </div>
+    </form>
+  </section>
+  <section id="notice" class="notice" role="status" aria-live="polite" hidden>
+    <p class="eyebrow" id="notice-kicker"></p>
+    <h2 id="notice-title"></h2>
+    <p id="notice-body"></p>
+  </section>
+  <article id="report" class="report" aria-labelledby="decision-title" hidden>
+    <section id="verdict" role="status" aria-live="polite">
+      <p class="eyebrow" id="decision-kicker"></p>
+      <h2 id="decision-title"></h2>
+      <p id="decision-detail"></p>
+    </section>
+    <div class="report-top">
+      <div>
+        <p class="eyebrow" id="report-kicker"></p>
+        <h2 id="report-title"></h2>
+      </div>
+      <span id="report-height" class="pill"></span>
+    </div>
+    <p class="description" id="report-summary" hidden></p>
+    <div id="report-data" class="report-data"></div>
+    <section class="evidence" id="evidence">
+      <h3>Evidence to check</h3>
+      <ul id="source-list"></ul>
+    </section>
+    <p class="disclaimer" id="report-limit" hidden></p>
+  </article>
+  <section id="submission-access" class="access-card" aria-labelledby="access-title">
+    <header>
+      <p class="eyebrow">GNO.LAND / SUBMISSION ACCESS</p>
+      <h2 id="access-title">Who can submit a proposal?</h2>
+      <p>Check whether Gno.land’s <code>MsgRun</code> allowlist covers GovDAO Tier 1 (T1) members. This is one on-chain gate, not a check of voting rights or every submission requirement.</p>
+    </header>
+    <form id="access-form" novalidate>
+      <div class="form-below">
+        <label for="access-proposal">Compare a GovDAO proposal <span class="access-optional">(optional)</span></label>
+        <button id="access-example" type="button" class="text-button">Try proposal #21</button>
+      </div>
+      <input id="access-proposal" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="300" aria-describedby="access-input-help" placeholder="https://gno.land/r/gov/dao:21">
+      <p class="hint" id="access-input-help">Leave blank to check current access. Compare a supported allowlist proposal to see what would change.</p>
+      <button id="access-submit" class="primary" type="submit">Check submission access now <span aria-hidden="true">→</span></button>
+    </form>
+    <section id="access-notice" class="access-notice" role="status" aria-live="polite" hidden>
+      <p class="eyebrow" id="access-notice-kicker"></p>
+      <h3 id="access-notice-title"></h3>
+      <p id="access-notice-body"></p>
+    </section>
+    <section id="access-report" class="access-report" aria-labelledby="access-result-title" hidden>
+      <div id="access-result" role="status" aria-live="polite">
+        <div class="report-top">
+          <div>
+            <p class="eyebrow" id="access-result-kicker"></p>
+            <h3 id="access-result-title"></h3>
+          </div>
+          <span id="access-result-height" class="pill"></span>
+        </div>
+        <p id="access-result-detail"></p>
+      </div>
+      <div id="access-data" class="report-data"></div>
+      <section class="evidence" id="access-evidence" aria-labelledby="access-evidence-title">
+        <h3 id="access-evidence-title">Check the evidence</h3>
+        <ul id="access-sources"></ul>
+        <p class="disclaimer" id="access-time"></p>
+      </section>
+    </section>
+    <section id="admission-preflight" class="preflight" aria-labelledby="preflight-title">
+      <header>
+        <p class="eyebrow">TIER 1 ADMISSION / PREFLIGHT</p>
+        <h3 id="preflight-title">Would a new T1 member meet the submission gate?</h3>
+        <p>Check a public Gno address against the current <code>MsgRun</code> gate, assuming it joins Tier 1 and the gate stays unchanged. Nothing is submitted. This doesn’t tell you who can be admitted, vote, or meet other submission requirements.</p>
+      </header>
+      <form id="preflight-form" novalidate>
+        <label for="preflight-candidate">Candidate public Gno address</label>
+        <input id="preflight-candidate" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="64" required aria-describedby="preflight-input-help" placeholder="g1…">
+        <p class="hint" id="preflight-input-help">Enter a public Gno address starting with <code>g1</code>.</p>
+        <button id="preflight-submit" class="primary" type="submit">Check candidate <span aria-hidden="true">→</span></button>
+      </form>
+      <section id="preflight-notice" class="access-notice" role="status" aria-live="polite" hidden>
+        <p class="eyebrow" id="preflight-notice-kicker"></p>
+        <h4 id="preflight-notice-title"></h4>
+        <p id="preflight-notice-body"></p>
+      </section>
+      <section id="preflight-report" class="access-report" aria-labelledby="preflight-result-title" hidden>
+        <div role="status" aria-live="polite">
+          <div class="report-top">
+            <div>
+              <p class="eyebrow" id="preflight-result-kicker"></p>
+              <h4 id="preflight-result-title"></h4>
+            </div>
+            <span id="preflight-window" class="pill"></span>
+          </div>
+          <p id="preflight-detail"></p>
+          <p id="preflight-address" class="preflight-address"></p>
+        </div>
+        <div id="preflight-data" class="report-data"></div>
+        <section class="evidence" aria-labelledby="preflight-evidence-title">
+          <h5 id="preflight-evidence-title">Check the evidence</h5>
+          <ul id="preflight-sources"></ul>
+          <p class="disclaimer" id="preflight-time"></p>
+        </section>
+      </section>
+    </section>
+  </section>
+  
+  <section id="admission-readiness" class="access-card" aria-labelledby="ready-title">
+    <header><h2 id="ready-title">Check an admission plan</h2><p>See if the person can submit proposals, whether a proposed fix covers them, and who else it would affect.</p></header>
+    <form id="ready-form" novalidate>
+      <label for="ready-candidate">Candidate’s public Gno address</label><input id="ready-candidate" type="text" spellcheck="false" autocomplete="off" maxlength="50" placeholder="g1…">
+      <label for="ready-proposal">Pending allowlist proposal <span class="access-optional">(optional)</span></label><input id="ready-proposal" type="url" inputmode="url" autocomplete="off" placeholder="https://gno.land/r/gov/dao:21">
+      <div class="readiness-actions"><button id="ready-submit" class="primary" type="submit">Check the plan</button><button id="ready-example" class="text-button" type="button">Try a member it covers</button><button id="ready-missed" class="text-button" type="button">Try an address it misses</button></div>
+    </form>
+    <p id="ready-status" role="status">Check whether the candidate can submit proposals and who a proposed change would affect.</p>
+    <article id="ready-result" class="access-report ready-result" aria-labelledby="ready-verdict" hidden>
+      <h3 id="ready-verdict"></h3><p id="ready-plain"></p>
+      <dl id="ready-facts" class="facts"></dl>
+      <p id="ready-next" class="ready-next"></p>
+      <details id="ready-details"><summary>Review the addresses and evidence</summary><div id="ready-evidence"></div></details>
+      <div class="readiness-actions"><button id="ready-copy" class="text-button" type="button">Copy review note</button><button id="ready-recheck" class="text-button" type="button">Recheck after changes</button></div>
+    </article>
+  </section>
+
+<footer class="case-footer"><span>Proposal Inspector</span><span>Gno.land governance</span></footer>
+</main>
+</body>
+</html>
